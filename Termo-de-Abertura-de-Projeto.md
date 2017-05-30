@@ -64,4 +64,4 @@ Os entregáveis serão enviados semanalmente;
 
 ## 7. Riscos
 
-Descrito em Identificação dos Riscos no [Plano de Gerenciamento de Riscos](https://github.com/brenofdc/CaronaUniversitaria/wiki/Plano-de-Gerenciamento-de-Riscos)
+Descrito em Identificação dos Riscos no [Plano de Gerenciamento de Riscos]
