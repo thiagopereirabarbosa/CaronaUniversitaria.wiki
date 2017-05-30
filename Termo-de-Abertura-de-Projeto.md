@@ -17,7 +17,7 @@ Termo de Abertura de Projeto
 
 ## 1. Justificativa do projeto
 
- A ideia do Projeto CaronaUniversitária, surgiu com a necessidade de facilitar a locomoção dos alunos na ida e na volta da Universidade/faculdade. Conversando com alguns alunos, foi possível observar que muitos deles moram próximos uns dos outros, onde alguns possuem veículos e passam próximo de terminais ou vias principais para ir até a Universidade/faculdade. Portanto, o aplicativo CaronaUniversitaria, trás uma proposta para diminuir o gasto de tempo na espera do transporte coletivo, diminuir os riscos de assalto e ajudar motoristas a reduzirem o custo de combustível nas idas e vindas para a Universidade/faculdade.
+ A ideia do Projeto Carona Universitária, surgiu com a necessidade de facilitar a locomoção dos alunos na ida e na volta da Universidade/faculdade. Conversando com alguns alunos, foi possível observar que muitos deles moram próximos uns dos outros, onde alguns possuem veículos e passam próximo de terminais ou vias principais para ir até a Universidade/faculdade. Portanto, o aplicativo Carona Universitária, trás uma proposta para diminuir o gasto de tempo na espera do transporte coletivo, diminuir os riscos de assalto e ajudar motoristas a reduzirem o custo de combustível nas idas e vindas para a Universidade/faculdade.
 
     
 
